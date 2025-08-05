@@ -16,28 +16,34 @@ class OnBoardingPageWidget extends StatelessWidget {
       padding: const EdgeInsets.all(20),
       color: model.bgColor,
       child: Column(
-        mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+        mainAxisAlignment: MainAxisAlignment.center,
         children: [
           Image(
             image: AssetImage(model.image),
-            height: size.height * 0.45,
+            height: size.height * 0.4,
           ),
           Column(
+            mainAxisAlignment: MainAxisAlignment.start,
             children: [
               Text(
                 model.title,
-                style: Theme.of(context).textTheme.headlineMedium,
+                style: Theme.of(context).textTheme.titleLarge,
+                textAlign: TextAlign.center,
+              ),
+              const SizedBox(
+                height: 30.0,
               ),
               Text(
                 model.subTitle,
+                style: Theme.of(context).textTheme.bodyMedium,
                 textAlign: TextAlign.center,
               ),
             ],
           ),
-          Text(
-            model.counterText,
-            style: Theme.of(context).textTheme.titleLarge,
-          ),
+          // Text(
+          //   model.counterText,
+          //   style: Theme.of(context).textTheme.titleLarge,
+          // ),
           const SizedBox(
             height: 80.0,
           )

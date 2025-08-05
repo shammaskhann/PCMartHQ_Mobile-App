@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:liquid_swipe/liquid_swipe.dart';
+import 'package:pcmarthq/core/constants/app_theme.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 import 'package:pcmarthq/core/constants/app_routes.dart';
 import 'package:pcmarthq/presentation/screens/onboarding/cubit/onboarding_cubit.dart';
@@ -38,13 +39,15 @@ class OnboardingView extends StatelessWidget {
                 slideIconWidget: const Icon(Icons.arrow_back_ios),
                 waveType: WaveType.liquidReveal,
                 enableLoop: false,
+
                 // fullTransitionValue: 200,
               ),
               Positioned(
                 bottom: 60.0,
                 child: OutlinedButton(
-                  onPressed: () =>
-                      context.read<OnboardingCubit>().animateToNextSlide(),
+                  onPressed: () => context
+                      .read<OnboardingCubit>()
+                      .animateToNextSlide(context),
                   style: ElevatedButton.styleFrom(
                     side: const BorderSide(color: Colors.black26),
                     shape: const CircleBorder(),
@@ -63,7 +66,8 @@ class OnboardingView extends StatelessWidget {
                 top: 50,
                 right: 20,
                 child: TextButton(
-                  onPressed: () => context.read<OnboardingCubit>().skip(),
+                  onPressed: () =>
+                      context.read<OnboardingCubit>().skip(context),
                   child:
                       const Text("Skip", style: TextStyle(color: Colors.grey)),
                 ),

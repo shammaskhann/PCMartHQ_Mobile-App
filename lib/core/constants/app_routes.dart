@@ -1,5 +1,6 @@
 class RoutesConstant {
-  static String splash = '/';
-  static String onboarding = '/onboarding';
-  static String login = '/login';
+  static const String splash = '/';
+  static const String onboarding = '/onboarding';
+  static const String login = '/login';
+  static const String home = '/home';
 }

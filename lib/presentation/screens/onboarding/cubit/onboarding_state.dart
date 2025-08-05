@@ -18,8 +18,10 @@ class OnboardingState with _$OnboardingState {
           title: 'Welcome to PCMartHQ',
           subTitle:
               'Your ultimate destination for gaming PC components and builds',
-          counterText: '1/3',
-          bgColor: const Color(0xFFF8F9FA),
+          counterText: '',
+          bgColor: const Color(0xFF0F1A2F), // Deep space blue
+          // textColor: Colors.white,
+          // accentColor: const Color(0xFF4A4AE8), // Electric blue
         ),
       ),
       OnBoardingPageWidget(
@@ -28,8 +30,10 @@ class OnboardingState with _$OnboardingState {
           title: 'Build Your Dream PC',
           subTitle:
               'Customize and build your perfect gaming setup with our expert guidance',
-          counterText: '2/3',
-          bgColor: const Color(0xFFE3F2FD),
+          counterText: '',
+          bgColor: const Color(0xFF1A1B2F), // Dark indigo
+          // textColor: Colors.white,
+          // accentColor: const Color(0xFF03DAC6), // Teal accent
         ),
       ),
       OnBoardingPageWidget(
@@ -38,8 +42,10 @@ class OnboardingState with _$OnboardingState {
           title: 'Get Started Today',
           subTitle:
               'Join thousands of gamers who trust PCMartHQ for their builds',
-          counterText: '3/3',
-          bgColor: const Color(0xFFF3E5F5),
+          counterText: '',
+          bgColor: const Color(0xFF1F1D2C), // Dark purple
+          // textColor: Colors.white,
+          // accentColor: const Color(0xFFFF6B8B), // Pink accent
         ),
       ),
     ];
