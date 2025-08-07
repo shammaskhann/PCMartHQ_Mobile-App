@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:pcmarthq/core/constants/app_theme.dart';
 import 'package:pcmarthq/presentation/screens/home/cubit/home_cubit.dart';
+import 'package:pcmarthq/presentation/screens/home/widget/SearchBox&FavouriteWidget.dart';
+import 'package:pcmarthq/presentation/screens/home/widget/location_widget.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -25,10 +28,28 @@ class HomeView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: BlocBuilder<HomeCubit, HomeState>(
-        builder: (context, state) {
-          return const Center(child: Text('Home'));
-        },
+      body: SafeArea(
+        child: BlocBuilder<HomeCubit, HomeState>(
+          builder: (context, state) {
+            return Padding(
+              padding:
+                  const EdgeInsets.symmetric(vertical: 10.0, horizontal: 15),
+              child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Center(
+                      child: Text(
+                        'PcMartHQ',
+                        style: AppTextTheme.titleLarge
+                            .copyWith(color: lightPrimary),
+                      ),
+                    ),
+                    const LocationWidget(),
+                    const SearchBoxAndFavouriteWidget(),
+                  ]),
+            );
+          },
+        ),
       ),
     );
   }

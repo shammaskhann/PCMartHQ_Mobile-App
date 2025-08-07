@@ -4,10 +4,13 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 // ==================== //
 // === Color Scheme === //
 // ==================== //
-
+const Color lightPrimary = Color(0xFF3be4e4);
+const Color lightPrimaryVariant = Color(0xFF30b7b7);
 // Light Theme Colors
-const Color _lightPrimary = Color(0xFF4A4AE8); // Vibrant electric blue
-const Color _lightPrimaryVariant = Color(0xFF3838B8);
+// const Color _lightPrimary = Color(0xFF4A4AE8); // Vibrant electric blue
+// const Color _lightPrimaryVariant = Color(0xFF3838B8);
+const Color _lightPrimary = Color(0xFF3be4e4);
+const Color _lightPrimaryVariant = Color(0xFF30b7b7);
 const Color _lightSecondary = Color(0xFF03DAC6); // Teal accent
 const Color _lightSecondaryVariant = Color(0xFF018786);
 const Color _lightBackground = Color(0xFFFAFAFA); // Very light gray
